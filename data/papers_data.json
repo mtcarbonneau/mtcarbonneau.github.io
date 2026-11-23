@@ -1,5 +1,17 @@
 [
   {
+    "title": "GaLF-ST: Gaussian Latent Fields for Spatial Transcriptomics Reconstruction",
+    "authors": [
+      "Baichuan Yang",
+      "Yifan Luo",
+      "Yong Liu",
+      "Bing Su"
+    ],
+    "published": "2026-11-20T05:23:08Z",
+    "link": "http://arxiv.org/abs/2611.27143v1",
+    "pdf_link": "https://arxiv.org/pdf/2611.27143v1"
+  },
+  {
     "title": "ST-FateFlow: Continuous Gene-Spatial Reconstruction with Differentiation-Potential Learning from Time-Resolved Spatial Transcriptomics",
     "authors": [
       "Zhe Yu",
@@ -441,20 +453,5 @@
     "published": "2025-07-08T21:51:25Z",
     "link": "http://arxiv.org/abs/2507.06418v1",
     "pdf_link": "https://arxiv.org/pdf/2507.06418v1"
-  },
-  {
-    "title": "SemanticST: Spatially Informed Semantic Graph Learning for Clustering, Integration, and Scalable Analysis of Spatial Transcriptomics",
-    "authors": [
-      "Roxana Zahedi",
-      "Ahmadreza Argha",
-      "Nona Farbehi",
-      "Ivan Bakhshayeshi",
-      "Youqiong Ye",
-      "Nigel H. Lovell",
-      "Hamid Alinejad-Rokny"
-    ],
-    "published": "2025-06-13T06:30:48Z",
-    "link": "http://arxiv.org/abs/2506.11491v2",
-    "pdf_link": "https://arxiv.org/pdf/2506.11491v2"
   }
 ]
