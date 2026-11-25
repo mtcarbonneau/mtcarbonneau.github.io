@@ -1,5 +1,15 @@
 [
   {
+    "title": "Bayesian Learning of Spatially Heterogeneous Causal Structure in Spatial Transcriptomics",
+    "authors": [
+      "Kyungwook Back",
+      "Junsouk Choi"
+    ],
+    "published": "2026-11-24T18:28:56Z",
+    "link": "http://arxiv.org/abs/2611.33094v1",
+    "pdf_link": "https://arxiv.org/pdf/2611.33094v1"
+  },
+  {
     "title": "GaLF-ST: Gaussian Latent Fields for Spatial Transcriptomics Reconstruction",
     "authors": [
       "Baichuan Yang",
@@ -434,24 +444,5 @@
     "published": "2025-07-15T14:47:01Z",
     "link": "http://arxiv.org/abs/2507.11588v2",
     "pdf_link": "https://arxiv.org/pdf/2507.11588v2"
-  },
-  {
-    "title": "PAST: A multimodal single-cell foundation model for histopathology and spatial transcriptomics in cancer",
-    "authors": [
-      "Changchun Yang",
-      "Haoyang Li",
-      "Yushuai Wu",
-      "Yilan Zhang",
-      "Yifeng Jiao",
-      "Yu Zhang",
-      "Rihan Huang",
-      "Yuan Cheng",
-      "Yuan Qi",
-      "Xin Guo",
-      "Xin Gao"
-    ],
-    "published": "2025-07-08T21:51:25Z",
-    "link": "http://arxiv.org/abs/2507.06418v1",
-    "pdf_link": "https://arxiv.org/pdf/2507.06418v1"
   }
 ]
