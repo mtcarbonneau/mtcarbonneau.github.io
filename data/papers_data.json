@@ -1,5 +1,20 @@
 [
   {
+    "title": "Resolving cell states in spatial transcriptomics with SCATTER",
+    "authors": [
+      "Lei Huang",
+      "Yun Gong",
+      "Weiqiang Lin",
+      "Lindong Jiang",
+      "Hui Shen",
+      "Chaoyang Zhang",
+      "Hong-Wen Deng"
+    ],
+    "published": "2026-11-25T17:50:26Z",
+    "link": "http://arxiv.org/abs/2611.34798v1",
+    "pdf_link": "https://arxiv.org/pdf/2611.34798v1"
+  },
+  {
     "title": "Bayesian Learning of Spatially Heterogeneous Causal Structure in Spatial Transcriptomics",
     "authors": [
       "Kyungwook Back",
@@ -430,19 +445,5 @@
     "published": "2025-07-29T20:19:11Z",
     "link": "http://arxiv.org/abs/2507.22212v1",
     "pdf_link": "https://arxiv.org/pdf/2507.22212v1"
-  },
-  {
-    "title": "SToFM: a Multi-scale Foundation Model for Spatial Transcriptomics",
-    "authors": [
-      "Suyuan Zhao",
-      "Yizhen Luo",
-      "Ganbo Yang",
-      "Yan Zhong",
-      "Hao Zhou",
-      "Zaiqing Nie"
-    ],
-    "published": "2025-07-15T14:47:01Z",
-    "link": "http://arxiv.org/abs/2507.11588v2",
-    "pdf_link": "https://arxiv.org/pdf/2507.11588v2"
   }
 ]
