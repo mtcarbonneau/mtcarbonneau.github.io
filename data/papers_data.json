@@ -89,6 +89,15 @@
     "pdf_link": "https://arxiv.org/pdf/2611.11796v1"
   },
   {
+    "title": "GraphPathology enables geometry-aware reconstruction of spatial transcriptomics from sparse molecular measurements",
+    "authors": [
+      "Truong-Son Hy"
+    ],
+    "published": "2026-11-03T17:51:48Z",
+    "link": "http://arxiv.org/abs/2611.34999v1",
+    "pdf_link": "https://arxiv.org/pdf/2611.34999v1"
+  },
+  {
     "title": "HistoTx: Early fusion of H&E images and spatial transcriptomics at varying spatial transcriptomics resolution with self-supervised learning",
     "authors": [
       "Alice Driessen",
@@ -432,18 +441,5 @@
     "published": "2025-08-02T21:11:36Z",
     "link": "http://arxiv.org/abs/2508.01490v2",
     "pdf_link": "https://arxiv.org/pdf/2508.01490v2"
-  },
-  {
-    "title": "Evaluating Integrative Strategies for Incorporating Phenotypic Features in Spatial Transcriptomics",
-    "authors": [
-      "Levin M Moser",
-      "Ahmad Kamal Hamid",
-      "Esteban Miglietta",
-      "Nodar Gogoberidze",
-      "Beth A Cimini"
-    ],
-    "published": "2025-07-29T20:19:11Z",
-    "link": "http://arxiv.org/abs/2507.22212v1",
-    "pdf_link": "https://arxiv.org/pdf/2507.22212v1"
   }
 ]
