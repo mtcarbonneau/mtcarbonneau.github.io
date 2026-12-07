@@ -1,5 +1,16 @@
 [
   {
+    "title": "Uncertainty-Aware Heterogeneous Graph Learning for Spatial Transcriptomics Prediction from Histology",
+    "authors": [
+      "Bai Sun",
+      "Jingkun Yu",
+      "Haoyang Li"
+    ],
+    "published": "2026-12-04T08:33:39Z",
+    "link": "http://arxiv.org/abs/2612.07070v1",
+    "pdf_link": "https://arxiv.org/pdf/2612.07070v1"
+  },
+  {
     "title": "Resolving cell states in spatial transcriptomics with SCATTER",
     "authors": [
       "Lei Huang",
@@ -424,22 +435,5 @@
     "published": "2025-08-10T08:09:06Z",
     "link": "http://arxiv.org/abs/2508.07225v1",
     "pdf_link": "https://arxiv.org/pdf/2508.07225v1"
-  },
-  {
-    "title": "A Large-Scale Benchmark of Cross-Modal Learning for Histology and Gene Expression in Spatial Transcriptomics",
-    "authors": [
-      "Rushin H. Gindra",
-      "Giovanni Palla",
-      "Mathias Nguyen",
-      "Sophia J. Wagner",
-      "Manuel Tran",
-      "Fabian J Theis",
-      "Dieter Saur",
-      "Lorin Crawford",
-      "Tingying Peng"
-    ],
-    "published": "2025-08-02T21:11:36Z",
-    "link": "http://arxiv.org/abs/2508.01490v2",
-    "pdf_link": "https://arxiv.org/pdf/2508.01490v2"
   }
 ]
